@@ -136,7 +136,10 @@ return {
 							return not deno.is_workspace(params.bufnr)
 						end,
 					}),
-					null.builtins.formatting.shfmt,
+					null.builtins.formatting.shfmt.with({
+						-- Use space instead of tab for shfmt
+						extra_args = { "-i", "2" },
+					}),
 					null.builtins.formatting.stylua,
 					null.builtins.formatting.hclfmt.with({
 						extra_filetypes = { "terraform-vars" },
