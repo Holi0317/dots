@@ -1,4 +1,4 @@
-# For vim: LSP, linters, null-ls tools and more
+# For neovim: LSP, linters, null-ls tools and more
 
 [tools]
 actionlint = "latest"
