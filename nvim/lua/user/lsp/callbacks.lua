@@ -4,10 +4,11 @@ local M = {}
 -- via other tools managed via null-ls.
 -- Use lspconfig name here (not binary/mason name).
 local DISABLE_FORMAT = {
-	"lua_ls",
-	"jsonls",
-	"html",
+	"bashls",
 	"cssls",
+	"html",
+	"jsonls",
+	"lua_ls",
 	"yamlls",
 }
 
