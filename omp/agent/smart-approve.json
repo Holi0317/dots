@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "protectedPaths": [
+    ".env",
+    ".env.*",
+    "!.env.example",
+    "**/.ssh/**",
+    "**/.kube/config",
+    "**/.aws/credentials",
+    "**/.aws/config",
+    "**/.config/gh/hosts.yml",
+    "**/.config/gcloud/**",
+    "**/.git-credentials",
+    "**/.netrc",
+    "**/.npmrc",
+    "**/.pypirc",
+    "**/id_rsa",
+    "**/id_ed25519",
+    "**/*.pem",
+    "**/*.key",
+    "**/*.p12",
+    "**/*.kdbx",
+    "**/auth.json"
+  ],
+  "llmAnalysis": true,
+  "rememberDecisions": true,
+  "contextMaxChars": 3000,
+  "analysisTimeoutMs": 30000,
+  "rpcIdleTimeoutMs": 600000,
+  "model": "@tiny"
+}

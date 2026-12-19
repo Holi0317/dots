@@ -1,0 +1,49 @@
+modelRoles:
+  smol: opencode-go/qwen3.8-flash
+  default: opencode-go/minimax-m3
+  judge: opencode-go/jev-1.16
+enabledModels:
+  - opencode-go/*
+  - opencode-zen/*
+  - openai-codex/*
+symbolPreset: nerd
+theme:
+  dark: dark-gruvbox
+setupVersion: 3
+defaultThinkingLevel: auto
+personality: pragmatic
+tui:
+  textSizing: true
+  imeSafeCursor: false
+terminal:
+  showProgress: true
+extensions:
+  - smart-approve
+tools:
+  approvalMode: yolo
+memory:
+  backend: mnemopi
+edit:
+  mode: hashline
+secrets:
+  enabled: on
+cycleOrder:
+  - smol
+  - slow
+  - default
+hideThinkingBlock: true
+composer:
+  shape: box
+compaction:
+  thresholdPercent: 30
+  methodOrder:
+    - shake
+    - remote
+    - snapcompact
+    - handoff
+    - soft
+dev:
+  autoqaConsent: granted
+statusLine:
+  sessionAccent: true
+  transparent: false

@@ -14,3 +14,4 @@ dotfiles.default_mode = "symlink"
 "~/.config/mpv" = { source = "~/dots/mpv" }
 "~/.config/lazygit" = { source = "~/dots/lazygit" }
 "~/Library/Rime" = { source = "~/dots/rime" }
+"~/.omp/agent" = { source = "~/dots/omp/agent" }
