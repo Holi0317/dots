@@ -13,6 +13,7 @@ predict/
 cache/
 last-changelog-version
 secret-placeholder.key
+codex-client-version.json
 *.lock
 *.tmp
 *.bak
