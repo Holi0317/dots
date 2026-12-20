@@ -9,6 +9,13 @@ export-env {
   $env.ENV_CONVERSIONS.INFOPATH = $col_paths
 }
 
+# Setup XDG envs. omp requires them to respect xdg convention
+export-env {
+  $env.XDG_DATA_HOME = $"($env.HOME)/.local/share"
+  $env.XDG_STATE_HOME = $"($env.HOME)/.local/state"
+  $env.XDG_CACHE_HOME = $"($env.HOME)/.cache"
+}
+
 # Add our plugins to search path
 const NU_LIB_DIRS = [
   ($nu.config-path | path dirname | path join 'plugins')
