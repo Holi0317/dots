@@ -1,0 +1,7 @@
+[settings]
+experimental = true
+
+[skills.gh-stack]
+version = "latest"
+source = "github:github/gh-stack"
+path = "skills/gh-stack"
