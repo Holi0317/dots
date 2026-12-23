@@ -14,6 +14,9 @@ description: GitHub actions related preference and conventions
   to fetch latest version hash
 - Prefer latest version unless otherwise directed. Do not write whatever version
   you had in training data
+- Prefer constancy over this practice:
+  - If the action file uses branch reference, use branch reference instead
+  - If the workflow file refers to an older version of an action, use that older version
 
 # Mise
 

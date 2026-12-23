@@ -1,7 +1,21 @@
 [settings]
 experimental = true
 
+[settings.skills]
+auto_sync = true
+global_dirs = [
+  "~/.omp/agent/skills", # omp
+  "~/.claude/skills",    # Claude Code
+  "~/.agents/skills",    # Codex and OpenCode
+]
+
 [skills.gh-stack]
 version = "latest"
 source = "github:github/gh-stack"
 path = "skills/gh-stack"
+
+[skills.beads]
+source = "path:~/dots/skills/beads"
+
+[skills.gha]
+source = "path:~/dots/skills/gha"
