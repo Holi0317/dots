@@ -1,0 +1,13 @@
+# MacOS
+.DS_Store
+
+# Mise
+mise.local.toml
+mise.local.lock
+
+# Claude Code
+.claude/settings.local.json
+**/.claude/settings.local.json
+CLAUDE.local.md
+
+# vim: set ft=gitignore:

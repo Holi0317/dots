@@ -6,6 +6,7 @@ dotfiles.default_mode = "symlink"
 
 [dotfiles]
 "~/.gitconfig" = { source = "~/dots/gitconfig" }
+"~/.gitignore" = { source = "~/dots/gitignore_global" }
 "~/.config/nvim" = { source = "~/dots/nvim" }
 "~/Library/Application Support/nushell" = { source = "~/dots/nushell" }
 "~/.config/atuin" = { source = "~/dots/atuin" }
