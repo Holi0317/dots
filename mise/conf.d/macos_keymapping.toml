@@ -1,0 +1,12 @@
+# Keymapping for keychron
+# See ~/scripts/keymap.nu for details
+[bootstrap.macos.launchd.agents.key-remapping]
+program = "/opt/homebrew/bin/nu"
+args = ["~/scripts/keymap.nu"]
+run_at_load = true
+
+[bootstrap.macos.launchd.agents.key-remapping.launch_events."com.apple.iokit.matching"."com.apple.bluetooth.hostController"]
+IOProviderClass = "IOBluetoothHCIController"
+idProduct = "024F"
+idVendor = "05AC"
+IOMatchLaunchStream = true
