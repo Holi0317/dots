@@ -34,6 +34,10 @@ idiomatic_version_file_enable_tools = [
 
 # env_file = ".env" # load env vars from a dotenv file, see `MISE_ENV_FILE`
 
+[vars]
+# `personal` or `work`. Override in ~/.config/mise/config.local.toml
+profile = "personal"
+
 [settings.status]
 show_env = false
 show_tools = false
