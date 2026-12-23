@@ -1,6 +1,6 @@
 ---
 name: gha
-description: GitHub actions related preference and conventions
+description: GitHub actions related preference and conventions. Read on actionlint error as well.
 ---
 
 # Locking and pinning
@@ -18,6 +18,17 @@ description: GitHub actions related preference and conventions
   - If the action file uses branch reference, use branch reference instead
   - If the workflow file refers to an older version of an action, use that older version
 
+# `$/` reference to reusable actions
+
+Upstream docs: https://docs.github.com/en/enterprise-cloud@latest/actions/reference/workflows-and-actions/workflow-syntax#example-using-an-action-in-the-same-repository-as-the-workflow-at-the-running-commit-recommended
+
+TL;DR: We used to do a `actions/checkout` then reference reusable actions in the
+same repo via `./.github/actions/somthing` in the past. This is no longer the
+recommended approach. Use `$/.github/actions/something` instead.
+
+Note: This is a new syntax. If the repository you are working on still uses `./`
+syntax, keep using the old syntax. Again, constancy always wins.
+
 # Mise
 
 - If the repository has mise configured (`mise.toml` exist), assume all tooling
@@ -29,3 +40,8 @@ description: GitHub actions related preference and conventions
   it in mise. Do not install via mise without explicit user confirmation
 - Because we are not using `setup-<runtime>`, we need to setup caching
   ourselves. Make sure they are handled in steps
+
+# Actionlint
+
+Actionlint haven't been updated for a while and it doesn't recognize some new
+syntax. Notably the `$/` syntax. Ignore those errors.
