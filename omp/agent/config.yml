@@ -1,6 +1,6 @@
 modelRoles:
   smol: opencode-go/qwen3.8-flash
-  default: opencode-go/minimax-m3
+  default: opencode-go/glm-5.3
   judge: opencode-go/jev-1.16
 enabledModels:
   - opencode-go/*
