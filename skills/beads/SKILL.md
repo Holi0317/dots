@@ -28,6 +28,8 @@ beads as well.
 
 - Claim task when you start working on it
 - Close task when it is done
+- (Unless otherwise specified in AGENTS.md) Beads issues are local only. Never mention beads ticket ID
+  in the codebase.
 
 ## Task organization preference
 
