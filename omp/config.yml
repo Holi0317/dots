@@ -1,7 +1,9 @@
 modelRoles:
-  smol: opencode-go/qwen3.8-flash
+  tiny: opencode-go/qwen3.8-flash
+  smol: opencode-go/glm-5.3-flash
   default: opencode-go/glm-5.3
   judge: opencode-go/jev-1.16
+  slow: opencode-go/kimi-k3.1-pro
 enabledModels:
   - opencode-go/*
   - opencode-zen/*
@@ -28,6 +30,7 @@ edit:
 secrets:
   enabled: on
 cycleOrder:
+  - tiny
   - smol
   - slow
   - default
@@ -35,15 +38,30 @@ hideThinkingBlock: true
 composer:
   shape: box
 compaction:
-  thresholdPercent: 30
+  thresholdPercent: 70
   methodOrder:
     - shake
     - remote
     - snapcompact
     - handoff
     - soft
+  modelThresholds:
+    "opencode-go/gpt-*": "f240000"
+    # Only >= 272K context models
+    "openai-codex/gpt-6.1-sol": "f240000"
+    "openai-codex/gpt-6.1-terra": "f240000"
+    "openai-codex/gpt-6.2-sol": "f240000"
 dev:
   autoqaConsent: granted
 statusLine:
   sessionAccent: true
   transparent: false
+extendedContext: false
+modelPresets:
+  gpt:
+    modelRoles:
+      smol: openai-codex/gpt-6.1-terra
+      default: openai-codex/gpt-6.2-sol
+      slow: openai-codex/gpt-6.3-astra
+    defaultThinkingLevel: auto
+modelPreset: gpt
